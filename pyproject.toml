@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "keychron-he-cli"
+version = "0.1.0"
+description = "Zero-dependency macOS USB Raw HID diagnostic, calibration, actuation, and guarded DFU flash CLI for Keychron Hall Effect keyboards (K2 HE)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "suxb201" }]
+keywords = ["keychron", "k2-he", "hall-effect", "qmk", "hid", "macos", "cli"]
+classifiers = [
+    "Environment :: Console",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Hardware",
+]
+
+[project.scripts]
+keychron-he-cli = "keychron_he_cli:main"
+
+[tool.setuptools]
+py-modules = ["keychron_he_cli"]
